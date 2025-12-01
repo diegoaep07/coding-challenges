@@ -7,7 +7,7 @@ const getAge = (date) => {
 
   const actualData = new Date()
   let age = 0
-  if (dateData.month > actualData.getMotnh) {
+  if (dateData.month > actualData.getMonth() + 1) {
     age = actualData.getFullYear() - dateData.year - 1
   }
   else if (dateData.day > actualData.getDate()) {
@@ -21,4 +21,4 @@ const getAge = (date) => {
 
 }
 
-console.log(getAge('2007-10-27'))
+console.log(getAge('2007-03-30'))
